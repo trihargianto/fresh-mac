@@ -1,6 +1,12 @@
 {
-  "name": "what-to-install-on-mac",
+  "name": "fresh-mac",
   "version": "0.1.0",
+  "description": "Pick apps for your new Mac and get one Homebrew command that installs them all.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trihargianto/fresh-mac.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",

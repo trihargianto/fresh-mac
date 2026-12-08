@@ -1,0 +1,40 @@
+name: App request
+description: Suggest an app or command line tool for the catalog
+title: "Add <app name>"
+labels: ["app request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: App name
+      placeholder: Maccy
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Website
+      placeholder: https://maccy.app
+    validations:
+      required: true
+  - type: input
+    id: token
+    attributes:
+      label: Homebrew token
+      description: Search formulae.brew.sh. Leave empty if it's not on Homebrew.
+      placeholder: maccy
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Mac app (cask)
+        - Command line tool (formula)
+        - Not on Homebrew (download link)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should it be in Fresh Mac?
+      description: One or two sentences. What does it fix on a new Mac?
