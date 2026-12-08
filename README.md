@@ -12,6 +12,8 @@ Pick the apps and tools you want. Fresh Mac writes the Homebrew command that ins
 ![React 19](https://img.shields.io/badge/React-19-black?logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-black?logo=typescript)
 
+<img src="docs/screenshots/home.png" alt="Fresh Mac home page: a mix picker and a Terminal window with a ready-to-copy brew install command" width="900">
+
 </div>
 
 ## Why
