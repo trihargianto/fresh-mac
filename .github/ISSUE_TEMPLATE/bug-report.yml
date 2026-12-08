@@ -1,0 +1,25 @@
+name: Bug report
+description: Something on the site is broken or a command is wrong
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: If a brew command failed, paste the command and the error.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: link
+    attributes:
+      label: Share link
+      description: Use "Share link" on the site so we can see the same picks.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Safari 19 on macOS, iPhone 16
