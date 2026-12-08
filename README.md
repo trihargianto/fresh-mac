@@ -6,6 +6,8 @@
 
 Pick the apps and tools you want. Fresh Mac writes the Homebrew command that installs them all.
 
+**[Try it at fresh-mac.vercel.app →](https://fresh-mac.vercel.app/)**
+
 [![CI](https://github.com/trihargianto/fresh-mac/actions/workflows/ci.yml/badge.svg)](https://github.com/trihargianto/fresh-mac/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)
@@ -67,7 +69,7 @@ pnpm install
 pnpm dev
 ```
 
-Then open [http://localhost:3000](http://localhost:3000).
+Then open [http://localhost:3000](http://localhost:3000). The live site is at [fresh-mac.vercel.app](https://fresh-mac.vercel.app/).
 
 | Script | What it does |
 | --- | --- |
