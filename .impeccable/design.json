@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T13:00:00+00:00",
+  "title": "Design System: Fresh Mac",
+  "extensions": {
+    "colorMeta": {
+      "pill-black": {
+        "role": "primary",
+        "displayName": "Pill Black",
+        "canonical": "oklch(0.0% 0.000 85)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262523",
+          "#434240",
+          "#62615f",
+          "#838280",
+          "#a6a5a2",
+          "#cac9c6",
+          "#f0eeeb"
+        ]
+      },
+      "pill-text": {
+        "role": "primary",
+        "displayName": "Pill Text",
+        "canonical": "oklch(97.9% 0.000 85)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262523",
+          "#434240",
+          "#62615f",
+          "#838280",
+          "#a6a5a2",
+          "#cac9c6",
+          "#f0eeeb"
+        ]
+      },
+      "daylight-ground": {
+        "role": "neutral",
+        "displayName": "Daylight Ground",
+        "canonical": "oklch(98.5% 0.005 95)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#434240",
+          "#62615e",
+          "#83827f",
+          "#a5a5a3",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(100.0% 0.000 85)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262523",
+          "#434240",
+          "#62615f",
+          "#838280",
+          "#a6a5a2",
+          "#cac9c6",
+          "#f0eeeb"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "oklch(95.8% 0.008 91)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#43423e",
+          "#63615c",
+          "#84827e",
+          "#a6a5a2",
+          "#cac9c7",
+          "#efeeed"
+        ]
+      },
+      "window-chrome": {
+        "role": "neutral",
+        "displayName": "Window Chrome",
+        "canonical": "oklch(97.6% 0.005 95)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#434240",
+          "#62615e",
+          "#83827f",
+          "#a5a5a3",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "rgb(0 0 0 / 0.86)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262523",
+          "#434240",
+          "#62615f",
+          "#838280",
+          "#a6a5a2",
+          "#cac9c6",
+          "#f0eeeb"
+        ]
+      },
+      "ink-solid": {
+        "role": "neutral",
+        "displayName": "Ink Solid",
+        "canonical": "oklch(22.2% 0.004 85)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#434240",
+          "#62615f",
+          "#838280",
+          "#a6a5a3",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "oklch(53.1% 0.010 92)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262522",
+          "#43423e",
+          "#63615b",
+          "#84827d",
+          "#a6a5a1",
+          "#cac9c7",
+          "#efeeed"
+        ]
+      },
+      "ink-tertiary": {
+        "role": "neutral",
+        "displayName": "Ink Tertiary",
+        "canonical": "oklch(67.7% 0.012 90)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#44423d",
+          "#64615a",
+          "#84827c",
+          "#a7a5a0",
+          "#cac9c6",
+          "#efeeed"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(91.9% 0.011 90)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262522",
+          "#44423d",
+          "#64615a",
+          "#84827c",
+          "#a6a5a1",
+          "#cac9c6",
+          "#efeeed"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "oklch(86.4% 0.014 89)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#44423c",
+          "#646158",
+          "#85827b",
+          "#a7a59f",
+          "#cac9c6",
+          "#efeeed"
+        ]
+      },
+      "failure-red": {
+        "role": "status",
+        "displayName": "Failure Red",
+        "canonical": "oklch(55.6% 0.168 32)",
+        "tonalRamp": [
+          "#1c0201",
+          "#470d05",
+          "#771c0f",
+          "#ab2d1a",
+          "#c5604e",
+          "#d98f80",
+          "#ebbdb3",
+          "#ffe9e4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Chapter titles and inner page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section titles such as search results."
+      },
+      "title-small": {
+        "displayName": "Title Small",
+        "purpose": "Category names, step headings, Questions, the Your Mac popup title."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The Fresh Mac mark in nav and footer."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "The lead line under a page title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and FAQ answers."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, mixes, nav links, app names."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Counts, meta lines, window title, fact labels, with tabular figures."
+      },
+      "command": {
+        "displayName": "Command",
+        "purpose": "Homebrew command lines and the installer line only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "0 1px 2px rgb(40 32 16 / 0.05), 0 12px 32px -12px rgb(40 32 16 / 0.16)",
+        "purpose": "The sticky nav pill."
+      },
+      {
+        "name": "lift-high",
+        "value": "0 1px 2px rgb(40 32 16 / 0.06), 0 24px 56px -20px rgb(40 32 16 / 0.28)",
+        "purpose": "Terminal window, Your Mac pill and popup, toast."
+      },
+      {
+        "name": "sheet",
+        "value": "0 2px 4px rgb(40 32 16 / 0.06), 0 40px 80px -24px rgb(40 32 16 / 0.36)",
+        "purpose": "The app detail sheet only."
+      },
+      {
+        "name": "segment",
+        "value": "0 1px 2px rgb(40 32 16 / 0.1), 0 2px 8px -2px rgb(40 32 16 / 0.12)",
+        "purpose": "The selected mix inside its wash track."
+      },
+      {
+        "name": "frosted",
+        "value": "backdrop-filter: saturate(160%) blur(14px)",
+        "purpose": "Nav pill (92% white) and Your Mac pill (94% white)."
+      },
+      {
+        "name": "modal-backdrop",
+        "value": "background: rgb(28 27 25 / 0.28); backdrop-filter: blur(3px)",
+        "purpose": "Tint behind the app sheet."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Every transform and entrance."
+      },
+      {
+        "name": "micro",
+        "value": "160ms ease-out",
+        "purpose": "Colour, border and background hovers."
+      },
+      {
+        "name": "press",
+        "value": "180ms ease-out-expo, scale(0.97); add control scale(0.92)",
+        "purpose": "Button press feedback."
+      },
+      {
+        "name": "settle",
+        "value": "240ms ease-out-expo, from opacity 0.2 and blur(5px)",
+        "purpose": "The command redraw whenever the mix or picks change."
+      },
+      {
+        "name": "morph",
+        "value": "420ms cubic-bezier(0.16, 1, 0.3, 1), blur(2px) at 30%",
+        "purpose": "App icon View Transition from row into sheet."
+      },
+      {
+        "name": "sheet-in",
+        "value": "380ms ease-out-expo, from translateY(16px) scale(0.98)",
+        "purpose": "App sheet entrance."
+      },
+      {
+        "name": "sheet-out",
+        "value": "180ms ease-in, to translateY(10px) scale(0.98)",
+        "purpose": "App sheet exit, also used on history back."
+      },
+      {
+        "name": "float",
+        "value": "320ms ease-out-expo",
+        "purpose": "Your Mac pill rise, its Copy fold, the popup rise."
+      },
+      {
+        "name": "toast",
+        "value": "400ms ease-out-expo, from translateY(12px)",
+        "purpose": "Toast entrance."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transforms removed, fades kept, view transitions 0s",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Pill",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one black action per view: Copy command, Add to your Mac.",
+      "html": "<button class=\"ds-btn ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"7\" y=\"7\" width=\"9\" height=\"9\" rx=\"2\"/><path d=\"M13 7V5.5A1.5 1.5 0 0 0 11.5 4h-6A1.5 1.5 0 0 0 4 5.5v6A1.5 1.5 0 0 0 5.5 13H7\"/></svg>Copy command</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 50px; padding: 0 26px; border: 1px solid var(--line-strong, #d6d2c8); border-radius: 999px; background: #fff; color: #1c1b19; font: 500 16px var(--font-geist-sans, -apple-system, system-ui, sans-serif); cursor: pointer; transition: background-color 160ms ease-out, border-color 160ms ease-out, color 160ms ease-out, transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn:active { transform: scale(0.97); } .ds-btn:focus-visible { outline: 2px solid #1c1b19; outline-offset: 3px; } .ds-btn-primary { border-color: #000; background: #000; color: #f8f8f8; } .ds-btn-primary:hover { border-color: #2a2926; background: #2a2926; }"
+    },
+    {
+      "name": "Quiet Pill",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Every secondary action: Download Brewfile, Share link, Clear all, Undo.",
+      "html": "<button class=\"ds-btn-quiet\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 4v9M6 9.5l4 4 4-4M4.5 16h11\"/></svg>Download Brewfile</button>",
+      "css": ".ds-btn-quiet { display: inline-flex; align-items: center; gap: 8px; height: 50px; padding: 0 26px; border: 1px solid transparent; border-radius: 999px; background: transparent; color: #6e6c66; font: 500 16px var(--font-geist-sans, -apple-system, system-ui, sans-serif); cursor: pointer; transition: background-color 160ms ease-out, color 160ms ease-out, transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-quiet:hover { background: #f3f1eb; color: #1c1b19; } .ds-btn-quiet:active { transform: scale(0.97); } .ds-btn-quiet:focus-visible { outline: 2px solid #1c1b19; outline-offset: 3px; }"
+    },
+    {
+      "name": "Add Control",
+      "kind": "button",
+      "refersTo": "add-control",
+      "description": "Round add at the end of each app row; picked turns solid black.",
+      "html": "<div style=\"display:flex;gap:12px\"><button class=\"ds-add\" aria-pressed=\"false\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"><path d=\"M10 4v12M4 10h12\"/></svg></button><button class=\"ds-add\" aria-pressed=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 10.5 8 14.5 16 6\"/></svg></button></div>",
+      "css": ".ds-add { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid #d6d2c8; border-radius: 50%; background: #fff; color: #1c1b19; cursor: pointer; transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms cubic-bezier(0.16, 1, 0.3, 1), color 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-add:hover:not([aria-pressed=true]) { border-color: #1c1b19; } .ds-add:active { transform: scale(0.92); } .ds-add[aria-pressed=true] { border-color: #000; background: #000; color: #f8f8f8; } .ds-add:focus-visible { outline: 2px solid #1c1b19; outline-offset: 3px; }"
+    },
+    {
+      "name": "Mix Control",
+      "kind": "chip",
+      "refersTo": "mix-segment",
+      "description": "Segmented pills in a wash track; the selected mix is lifted paper.",
+      "html": "<div class=\"ds-mixes\"><button class=\"ds-mix\" aria-pressed=\"true\">Developer</button><button class=\"ds-mix\" aria-pressed=\"false\">Designer</button><button class=\"ds-mix\" aria-pressed=\"false\">Student</button><button class=\"ds-mix\" aria-pressed=\"false\">Minimal</button></div>",
+      "css": ".ds-mixes { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 4px; border: 1px solid #e7e4dc; border-radius: 999px; background: #f3f1eb; } .ds-mix { height: 36px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; color: #6e6c66; font: 500 14px var(--font-geist-sans, -apple-system, system-ui, sans-serif); cursor: pointer; transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), color 160ms ease-out, box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-mix:hover:not([aria-pressed=true]) { color: #1c1b19; } .ds-mix[aria-pressed=true] { background: #fff; color: #1c1b19; box-shadow: 0 1px 2px rgb(40 32 16 / 0.1), 0 2px 8px -2px rgb(40 32 16 / 0.12); } .ds-mix:focus-visible { outline: 2px solid #1c1b19; outline-offset: 3px; }"
+    },
+    {
+      "name": "Nav Pill",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "The floating white top bar: wordmark, search, links, and the flat black Your Mac button that opens the popup.",
+      "html": "<div class=\"ds-nav\"><a class=\"ds-word\" href=\"#\"><svg viewBox=\"0 0 20 20\" width=\"18\" height=\"18\"><path d=\"M10 2.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Zm0 0c-2 2.2-3 4.7-3 7.5s1 5.3 3 7.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>Fresh Mac</a><label class=\"ds-search\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"><circle cx=\"9\" cy=\"9\" r=\"5\"/><path d=\"m13 13 3.5 3.5\"/></svg><input type=\"search\" placeholder=\"Search 80 apps\"></label><a class=\"ds-navlink\" href=\"#\">How it works</a><button class=\"ds-count\">Your Mac<span>12</span></button></div>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 4px; max-width: 820px; height: 52px; padding: 6px; border: 1px solid #e7e4dc; border-radius: 999px; background: rgb(255 255 255 / 0.92); backdrop-filter: saturate(160%) blur(14px); box-shadow: 0 1px 2px rgb(40 32 16 / 0.05), 0 12px 32px -12px rgb(40 32 16 / 0.16); font-family: var(--font-geist-sans, -apple-system, system-ui, sans-serif); } .ds-word { display: flex; align-items: center; gap: 8px; height: 100%; padding: 0 14px 0 12px; color: #1c1b19; font: 500 19px/1 var(--font-display, Georgia, serif); letter-spacing: -0.02em; text-decoration: none; } .ds-search { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; height: 100%; padding: 0 14px; border-radius: 999px; background: #f3f1eb; color: #9a978f; transition: background-color 160ms ease-out; } .ds-search:focus-within { background: #ece9e1; color: #6e6c66; } .ds-search input { flex: 1; min-width: 0; border: 0; background: transparent; color: #1c1b19; font: 14px inherit; outline: none; } .ds-navlink { padding: 8px 12px; border-radius: 999px; color: #6e6c66; font-size: 14px; text-decoration: none; transition: color 160ms ease-out, background-color 160ms ease-out; } .ds-navlink:hover { color: #1c1b19; background: #f3f1eb; } .ds-navlink:focus-visible, .ds-count:focus-visible { outline: 2px solid #1c1b19; outline-offset: 3px; } .ds-count { display: flex; align-items: center; gap: 8px; height: 100%; padding: 0 6px 0 16px; border: 0; border-radius: 999px; background: #000; color: #f8f8f8; font: 500 14px var(--font-geist-sans, -apple-system, system-ui, sans-serif); cursor: pointer; } .ds-count span { min-width: 26px; height: 26px; padding: 0 7px; display: flex; align-items: center; justify-content: center; border-radius: 999px; background: rgb(255 255 255 / 0.16); font-size: 13px; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Terminal Window",
+      "kind": "custom",
+      "refersTo": "terminal-window",
+      "description": "The signature: a white macOS window holding the Homebrew command in Geist Mono.",
+      "html": "<div class=\"ds-window\"><div class=\"ds-bar\"><span class=\"ds-dots\"><i></i><i></i><i></i></span><span class=\"ds-wname\">Terminal</span></div><div class=\"ds-wbody\"><div><div class=\"ds-wtitle\">Paste this into Terminal</div><div class=\"ds-wsum\">9 apps and 3 command line tools</div></div><pre class=\"ds-lines\"><span class=\"ds-label\">Apps</span><code><span class=\"ds-prompt\">$</span><span><span class=\"ds-verb\">brew install --cask</span> ghostty raycast arc</span></code><span class=\"ds-label\">Command line tools</span><code><span class=\"ds-prompt\">$</span><span><span class=\"ds-verb\">brew install</span> git gh jq</span></code></pre></div></div>",
+      "css": ".ds-window { display: flex; flex-direction: column; max-width: 820px; border: 1px solid #e7e4dc; border-radius: 14px; background: #fff; box-shadow: 0 1px 2px rgb(40 32 16 / 0.06), 0 24px 56px -20px rgb(40 32 16 / 0.28); overflow: hidden; font-family: var(--font-geist-sans, -apple-system, system-ui, sans-serif); } .ds-bar { position: relative; display: flex; align-items: center; height: 38px; padding: 0 14px; border-bottom: 1px solid #e7e4dc; background: #f8f7f3; } .ds-dots { display: flex; gap: 8px; } .ds-dots i { width: 12px; height: 12px; border-radius: 50%; background: #ff5f57; box-shadow: inset 0 0 0 0.5px rgb(0 0 0 / 0.12); } .ds-dots i:nth-child(2) { background: #febc2e; } .ds-dots i:nth-child(3) { background: #28c840; } .ds-wname { position: absolute; left: 50%; transform: translateX(-50%); color: #9a978f; font-size: 13px; font-weight: 500; } .ds-wbody { display: flex; flex-direction: column; gap: 16px; padding: 20px 24px 18px; } .ds-wtitle { color: #1c1b19; font-weight: 500; font-size: 15px; } .ds-wsum { color: #6e6c66; font-size: 13px; font-variant-numeric: tabular-nums; } .ds-lines { display: flex; flex-direction: column; gap: 2px; margin: 0; font: 14px/1.7 var(--font-geist-mono, ui-monospace, Menlo, monospace); white-space: normal; animation: ds-settle 240ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-lines code { display: flex; gap: 10px; margin-bottom: 14px; color: #1c1b19; font: inherit; } .ds-label { color: #9a978f; font: 500 12px var(--font-geist-sans, -apple-system, system-ui, sans-serif); } .ds-prompt { color: #9a978f; } .ds-verb { color: #6e6c66; } @keyframes ds-settle { from { opacity: 0.2; filter: blur(5px); } } @media (prefers-reduced-motion: reduce) { .ds-lines { animation: none; } }"
+    },
+    {
+      "name": "App Row",
+      "kind": "custom",
+      "refersTo": "add-control",
+      "description": "A hairline-topped list row, never a card: icon, name, one line, meta, add control.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 8l4 4-4 4M12.5 16.5H18\"/></svg></span><div class=\"ds-rtext\"><a class=\"ds-rname\" href=\"#\">ripgrep</a><p class=\"ds-rblurb\">Searches a whole folder of code in an instant.</p><p class=\"ds-rmeta\">Command line tool · Free · Open source</p></div><button class=\"ds-add2\" aria-label=\"Add\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"><path d=\"M10 4v12M4 10h12\"/></svg></button></div>",
+      "css": ".ds-row { display: flex; align-items: flex-start; gap: 14px; max-width: 520px; padding: 16px 0; border-top: 1px solid #e7e4dc; font: 15px/1.55 var(--font-geist-sans, -apple-system, system-ui, sans-serif); } .ds-icon { flex: none; display: flex; width: 36.96px; height: 36.96px; margin: 3.52px; padding: 6.6px; border-radius: 22%; background: #1c1b19; color: #f8f8f8; } .ds-icon svg { width: 100%; height: 100%; } .ds-rtext { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; } .ds-rname { color: #1c1b19; font-weight: 500; text-decoration: none; } .ds-rname:hover { text-decoration: underline; } .ds-rname:focus-visible, .ds-add2:focus-visible { outline: 2px solid #1c1b19; outline-offset: 3px; } .ds-rblurb { margin: 0; color: #6e6c66; font-size: 14px; line-height: 1.45; } .ds-rmeta { margin: 2px 0 0; color: #9a978f; font-size: 12px; } .ds-add2 { flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin-top: 4px; border: 1px solid #d6d2c8; border-radius: 50%; background: #fff; color: #1c1b19; cursor: pointer; } .ds-add2:hover { border-color: #1c1b19; }"
+    },
+    {
+      "name": "Category Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Paper pills linking to other categories.",
+      "html": "<a class=\"ds-chip\" href=\"#\">Browsers</a>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; border: 1px solid #e7e4dc; border-radius: 999px; background: #fff; color: #6e6c66; font: 14px var(--font-geist-sans, -apple-system, system-ui, sans-serif); text-decoration: none; transition: color 160ms ease-out, border-color 160ms ease-out; } .ds-chip:hover { border-color: #9a978f; color: #1c1b19; } .ds-chip:focus-visible { outline: 2px solid #1c1b19; outline-offset: 3px; }"
+    },
+    {
+      "name": "Your Mac Pill",
+      "kind": "custom",
+      "refersTo": "setup-pill",
+      "description": "White frosted pill fixed at bottom centre; Copy joins once the page command scrolls away.",
+      "html": "<div class=\"ds-setup\"><button class=\"ds-stoggle\">Your Mac <span class=\"ds-scount\">12 picks</span><span class=\"ds-chev\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.5 12.5 10 8l4.5 4.5\"/></svg></span></button><button class=\"ds-scopy\">Copy command</button></div>",
+      "css": ".ds-setup { display: inline-flex; align-items: center; gap: 4px; padding: 5px; border: 1px solid #e7e4dc; border-radius: 999px; background: rgb(255 255 255 / 0.94); backdrop-filter: saturate(160%) blur(14px); box-shadow: 0 1px 2px rgb(40 32 16 / 0.06), 0 24px 56px -20px rgb(40 32 16 / 0.28); font-family: var(--font-geist-sans, -apple-system, system-ui, sans-serif); } .ds-stoggle { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 10px 0 16px; border: 0; border-radius: 999px; background: transparent; color: #1c1b19; font: 500 14px inherit; cursor: pointer; transition: background-color 160ms ease-out; } .ds-stoggle:hover { background: #f3f1eb; } .ds-scount { color: #6e6c66; font-weight: 400; font-variant-numeric: tabular-nums; } .ds-chev { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #f3f1eb; } .ds-scopy { height: 40px; padding: 0 18px; border: 1px solid #000; border-radius: 999px; background: #000; color: #f8f8f8; font: 500 14px inherit; cursor: pointer; } .ds-scopy:hover { background: #2a2926; border-color: #2a2926; } .ds-stoggle:focus-visible, .ds-scopy:focus-visible { outline: 2px solid #1c1b19; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Calm Daylight",
+    "overview": "**Creative North Star: \"Calm Daylight\"**\n\nFresh Mac is a quiet morning page. A warm daylight ground, a short light serif sentence, a white macOS-style Terminal window holding the visitor's command, and one black pill that copies it. Everything else steps back: secondary actions are text pills, lists are hairline rows, and the only colour on screen belongs to real app icons and the window's traffic-light dots.\n\nDensity is low and centred at the top, then settles into a measured editorial column (1120px) for the catalog and the how-it-works chapter. Things that float over the page (the nav pill, the Terminal window, the Your Mac pill and its popup, the toast, the app sheet) are white paper with a soft warm shadow; everything in the flow is flat and separated by hairlines. Motion is short and exponential: the command settles from a soft blur when it changes, and an opened app's icon flies from its row into the sheet.\n\nThe world explicitly refuses the reference product it grew past: no three-column card grid, no dark floating bottom bar with an icon strip, no \"Best X for Mac\" section links.",
+    "keyCharacteristics": [
+      "Warm off-white ground with white paper surfaces and warm grey hairlines.",
+      "Source Serif 4 at weight 300 with tight negative tracking for every heading.",
+      "Geist for all interface text; Geist Mono only for text that gets pasted into Terminal.",
+      "Fully round pills for every control; one solid black pill carries the main action.",
+      "No accent hue: picked and selected states are ink.",
+      "Real app icons, with bare marks seated on a paper or ink tile."
+    ],
+    "rules": [
+      {
+        "name": "The Ink Picks Rule",
+        "body": "Selected and picked states are drawn in ink or black, never in a hue. Colour on the page belongs to app icons, the traffic-light dots and a failed copy, nothing else.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Copy Rule",
+        "body": "Exactly one black Copy pill is visible at a time. The Your Mac pill's Copy folds away while the page's own command is on screen.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Serif Rule",
+        "body": "Every heading is Source Serif 4 at weight 300, tracked between -0.03em and -0.04em, with its optical size set (36, 48 or 60). Only the wordmark and footer mark take 500.",
+        "section": "typography"
+      },
+      {
+        "name": "The Terminal Mono Rule",
+        "body": "Geist Mono appears only on text a visitor pastes into Terminal: command lines and the Homebrew installer line. Labels inside the Terminal window, counts and the empty state stay in Geist.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flexbox Only Rule",
+        "body": "Every layout is flexbox, wrapping where it needs columns. CSS grid is not used anywhere.",
+        "section": "layout"
+      },
+      {
+        "name": "The Rows Not Cards Rule",
+        "body": "Apps are listed as hairline-separated rows (icon, name, one line, meta, round add control), never as cards and never in a three-column grid.",
+        "section": "layout"
+      },
+      {
+        "name": "The Floating Paper Rule",
+        "body": "Only surfaces that float over the page carry a shadow: nav pill, Terminal window, Your Mac pill, popup, toast, sheet, selected mix. Anything in the document flow is flat and divided by hairlines.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pill Rule",
+        "body": "Controls are fully round (999px or 50%). Square or slightly rounded buttons do not exist in this system.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** keep one black pill as the main action in any view, with every other action as a quiet or outline pill.",
+      "**Do** set every heading in Source Serif 4 at weight 300 with negative tracking and its optical size.",
+      "**Do** list apps as hairline-separated rows with a round add control, two across on wide screens.",
+      "**Do** give shadows only to paper that floats over the page, using the warm Lift, Lift High or Sheet values.",
+      "**Do** show real app icons, seating bare marks on a paper or ink tile at 22% radius.",
+      "**Do** keep motion short and exponential (cubic-bezier(0.16, 1, 0.3, 1)) and drop transforms under reduced motion."
+    ],
+    "donts": [
+      "**Don't** add an accent hue for selection, links or picked state; use ink.",
+      "**Don't** use Geist Mono for anything a visitor would not paste into Terminal.",
+      "**Don't** put a small label, eyebrow or kicker above a heading; headings stand alone.",
+      "**Don't** lay out apps as cards or in a three-column card grid.",
+      "**Don't** draw a dark floating bottom bar with an icon strip; the bottom pill stays white and text-led.",
+      "**Don't** write \"Best X for Mac\" section links; category links read \"All x\" with an arrow.",
+      "**Don't** use CSS grid; build every layout with flexbox.",
+      "**Don't** use a double em dash in copy."
+    ]
+  }
+}

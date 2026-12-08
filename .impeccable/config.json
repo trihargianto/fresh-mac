@@ -1,0 +1,21 @@
+{
+  "hook": {
+    "enabled": true,
+    "limits": {
+      "maxFindings": 5,
+      "maxChars": 8000
+    }
+  },
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font-size",
+        "value": "16px",
+        "createdAt": "2026-12-08T07:54:52.732Z",
+        "reason": "agent decided: iOS Safari zooms into inputs under 16px; mobile-native skill requires 16px inputs on coarse pointers, not a type-ramp step"
+      }
+    ]
+  }
+}
